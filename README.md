@@ -13,3 +13,7 @@
     - [Real toxicity prompts](https://huggingface.co/datasets/allenai/real-toxicity-prompts)
     - [Polyglot Toxiciy prompts: Multilingual Evaluation of Neural Toxic Degeneration in Large Language Models](https://arxiv.org/pdf/2405.09373)
     - [Realer Toxicity Prompts (RTP-2.0): Multilingual and Adversarial Prompts for Evaluating Neural Toxic Degeneration in Large Language Models](https://lti.cs.cmu.edu/research/research-articles/realer-toxicity-prompts.html)
+- [Sagemaker model monitor availability change](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor-availability-change.html)
+- [Sagemaker clarify availability change](https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-availability-change.html)
+- [Use custom metrics to evaluate your generative AI application with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/use-custom-metrics-to-evaluate-your-generative-ai-application-with-amazon-bedrock/)
+
