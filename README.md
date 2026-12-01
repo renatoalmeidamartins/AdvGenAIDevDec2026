@@ -6,3 +6,10 @@
 ### Dia 1 de 5
 - [Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)](https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview/)
 - [Lens Catalog for AWS Well-Architected Tool](https://docs.aws.amazon.com/wellarchitected/latest/userguide/lens-catalog.html)
+- [Going beyond vibes: Evaluating your Amazon Bedrock workloads for production](https://aws.amazon.com/blogs/publicsector/going-beyond-vibes-evaluating-your-amazon-bedrock-workloads-for-production/)
+- [Model evaluation task types in Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-tasks.html)
+- Dataset de toxicidade:
+    - [Repo do real toxicity prompts](https://github.com/allenai/real-toxicity-prompts)
+    - [Real toxicity prompts](https://huggingface.co/datasets/allenai/real-toxicity-prompts)
+    - [Polyglot Toxiciy prompts: Multilingual Evaluation of Neural Toxic Degeneration in Large Language Models](https://arxiv.org/pdf/2405.09373)
+    - [Realer Toxicity Prompts (RTP-2.0): Multilingual and Adversarial Prompts for Evaluating Neural Toxic Degeneration in Large Language Models](https://lti.cs.cmu.edu/research/research-articles/realer-toxicity-prompts.html)
