@@ -40,3 +40,11 @@
 - [Languages supported in Amazon Comprehend](https://docs.aws.amazon.com/comprehend/latest/dg/supported-languages.html)
 - [Amazon Bedrock Knowledge Bases now supports metadata filtering to improve retrieval accuracy](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-knowledge-bases-now-supports-metadata-filtering-to-improve-retrieval-accuracy/)
 - [Super charge your LLMs with RAG at scale using AWS Glue for Apache Spark](https://aws.amazon.com/blogs/machine-learning/super-charge-your-llms-with-rag-at-scale-using-aws-glue-for-apache-spark/)
+### Links do dia 3
+- Parte 1 de uma série com 7 artigos sobre GLue Data Quality: [Getting started with AWS Glue Data Quality from the AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/getting-started-with-aws-glue-data-quality-from-the-aws-glue-data-catalog/)
+- [Use the ApplyGuardrail API in your application](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use-independent-api.html)
+- Existente no Macie: [Quick reference: Managed data identifiers by type](https://docs.aws.amazon.com/macie/latest/user/mdis-reference-quick.html)
+- [Managed Conformance Pack Catalog for AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/managed-conformance-pack-catalog.html)
+- [Implement data quality checks on Amazon Redshift data assets and integrate with Amazon DataZone](https://aws.amazon.com/blogs/big-data/implement-data-quality-checks-on-amazon-redshift-data-assets-and-integrate-with-amazon-datazone/)
+- [Token-oriented object notation - toon](https://github.com/toon-format/toon)
+- [New Amazon Bedrock capabilities enhance data processing and retrieval](https://aws.amazon.com/blogs/aws/new-amazon-bedrock-capabilities-enhance-data-processing-and-retrieval/)
