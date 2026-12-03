@@ -48,3 +48,10 @@
 - [Implement data quality checks on Amazon Redshift data assets and integrate with Amazon DataZone](https://aws.amazon.com/blogs/big-data/implement-data-quality-checks-on-amazon-redshift-data-assets-and-integrate-with-amazon-datazone/)
 - [Token-oriented object notation - toon](https://github.com/toon-format/toon)
 - [New Amazon Bedrock capabilities enhance data processing and retrieval](https://aws.amazon.com/blogs/aws/new-amazon-bedrock-capabilities-enhance-data-processing-and-retrieval/)
+- Prompt engineering
+    - [ReAct: Synergizing Reasoning and Acting in Language Models](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/)
+    - [What is Prompt Engineering?](https://aws.amazon.com/what-is/prompt-engineering/)
+    - [Implementing advanced prompt engineering with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/implementing-advanced-prompt-engineering-with-amazon-bedrock/)
+    - Na documentação do Bedrock:
+        - [Prompt engineering concepts](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering-guidelines.html)
+        - [Design a prompt](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html)
