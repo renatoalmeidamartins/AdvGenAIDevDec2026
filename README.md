@@ -16,7 +16,7 @@
 - [Sagemaker model monitor availability change](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor-availability-change.html)
 - [Sagemaker clarify availability change](https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-availability-change.html)
 - [Use custom metrics to evaluate your generative AI application with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/use-custom-metrics-to-evaluate-your-generative-ai-application-with-amazon-bedrock/)
-## Links do dia 2
+### Dia 2 de 5
 - [LLM-as-a-judge on Amazon Bedrock Model Evaluation](https://aws.amazon.com/blogs/machine-learning/llm-as-a-judge-on-amazon-bedrock-model-evaluation/)
 - [New RAG evaluation and LLM-as-a-judge capabilities in Amazon Bedrock](https://aws.amazon.com/blogs/aws/new-rag-evaluation-and-llm-as-a-judge-capabilities-in-amazon-bedrock/)
 - [Built-in metric evaluator prompts for model-as-a-judge evaluation jobs](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-type-judge-prompt.html)
@@ -40,7 +40,7 @@
 - [Languages supported in Amazon Comprehend](https://docs.aws.amazon.com/comprehend/latest/dg/supported-languages.html)
 - [Amazon Bedrock Knowledge Bases now supports metadata filtering to improve retrieval accuracy](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-knowledge-bases-now-supports-metadata-filtering-to-improve-retrieval-accuracy/)
 - [Super charge your LLMs with RAG at scale using AWS Glue for Apache Spark](https://aws.amazon.com/blogs/machine-learning/super-charge-your-llms-with-rag-at-scale-using-aws-glue-for-apache-spark/)
-### Links do dia 3
+### Dia 3 de 5
 - Parte 1 de uma série com 7 artigos sobre GLue Data Quality: [Getting started with AWS Glue Data Quality from the AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/getting-started-with-aws-glue-data-quality-from-the-aws-glue-data-catalog/)
 - [Use the ApplyGuardrail API in your application](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use-independent-api.html)
 - Existente no Macie: [Quick reference: Managed data identifiers by type](https://docs.aws.amazon.com/macie/latest/user/mdis-reference-quick.html)
@@ -75,3 +75,13 @@
 - Apresentaçao do Strands SDK
     - [Introducing Strands Agents, an Open Source AI Agents SDK](https://aws.amazon.com/blogs/opensource/introducing-strands-agents-an-open-source-ai-agents-sdk/)
     - [Strands Agents SDK: A technical deep dive into agent architectures and observability](https://aws.amazon.com/blogs/machine-learning/strands-agents-sdk-a-technical-deep-dive-into-agent-architectures-and-observability/)
+### Dia 4 de 5
+- [Jailbreaking LLM-Powered Robots for Dangerous Actions "Alarmingly Easy," Researchers Find](https://www.hackster.io/news/jailbreaking-llm-powered-robots-for-dangerous-actions-alarmingly-easy-researchers-find-ccdb77deaf66)
+- [AWS re:Invent 2024 - Mitigating the OWASP Top 10 for LLMs: Build secure gen AI applications (AIM283)](https://www.youtube.com/watch?v=ewxCqXYoz4A)
+- [2025 Top 10 Risk & Mitigations for LLMs and Gen AI Apps](https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/)
+- [Mapping to OWASP top 10 for LLM applications](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-security/owasp-top-ten.html), parte do Prescriptive guidance de "Security for agentic AI on AWS"
+- Embora esta funcionalidade do Sagemaker AI [Role Manager availability change](https://docs.aws.amazon.com/sagemaker/latest/dg/role-manager-availability-change.html) esteja descontinuada, a necessidade de definição de personas se mantem. 
+- [Zero-trust architecture](https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf)
+- [AI Risk management framework](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)
+- [Schema JSON do Sagemaker model card](https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html#model-cards-json-schema). Pesquisa que influenciou model cards: [Model Cards for Model Reporting](https://arxiv.org/pdf/1810.03993)
+- [Sagemaker clarify nao está disponivel, e este link descreve as opcoes alternativas](https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-availability-change.html)
