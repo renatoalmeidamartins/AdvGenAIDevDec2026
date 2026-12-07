@@ -85,3 +85,6 @@
 - [AI Risk management framework](https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)
 - [Schema JSON do Sagemaker model card](https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html#model-cards-json-schema). Pesquisa que influenciou model cards: [Model Cards for Model Reporting](https://arxiv.org/pdf/1810.03993)
 - [Sagemaker clarify nao está disponivel, e este link descreve as opcoes alternativas](https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-availability-change.html)
+- [EU AI Act](https://artificialintelligenceact.eu/)
+- [AI Security Scoping Matrix](https://aws.amazon.com/ai/security/generative-ai-scoping-matrix/)
+- [Agentic AI Security Scoping Matrix](https://aws.amazon.com/ai/security/agentic-ai-scoping-matrix/)
