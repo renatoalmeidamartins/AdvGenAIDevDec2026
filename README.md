@@ -1,7 +1,7 @@
 # AdvGenAIDevDec2026
 ## Acesso a labs, material e pesquisa
 - [Labs e material](https://us-east-1.student.classrooms.aws.training/class/ilt%23dSwWHzRihauMiL75Ko8JXy)
-
+- [Pesquisa de satisfação](https://myclass.skillbuilder.aws), a classe está na lista de "classes concluidas". Ali está o botão de avaliação.
 ## Links do curso
 ### Dia 1 de 5
 - [Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)](https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview/)
@@ -111,3 +111,12 @@
 - [Generative AI model monitoring](https://docs.aws.amazon.com/sagemaker/latest/dg/genai-model-monitoring.html)
 - [Measuring GitHub Copilot’s Impact on Productivity](https://cacm.acm.org/research/measuring-github-copilots-impact-on-productivity/)
 - [AWS reimagines the getting started experience](https://aws.amazon.com/blogs/aws/aws-reimagines-the-getting-started-experience/)
+- Lista de metricas no Sagemaker AI, classificadas por metricas em predicao numerica e classificacao[Metrics reference](https://docs.aws.amazon.com/sagemaker/latest/dg/canvas-metrics.html)
+- [Evaluator prompts used in a RAG evaluation job](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-eval-prompt.html)
+- [Built-in metric evaluator prompts for model-as-a-judge evaluation jobs](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-type-judge-prompt.html)
+- [Amazon EventBridge – Event-Driven AWS Integration for your SaaS Applications](https://aws.amazon.com/blogs/aws/amazon-eventbridge-event-driven-aws-integration-for-your-saas-applications/)
+- [AWS Cloud Map: Easily create and maintain custom maps of your applications](https://aws.amazon.com/blogs/aws/aws-cloud-map-easily-create-and-maintain-custom-maps-of-your-applications/)
+- [AWS Cloud Map features](https://aws.amazon.com/cloud-map/features/)
+- [Build an end-to-end attribute-based access control strategy with AWS IAM Identity Center and Okta](https://aws.amazon.com/blogs/security/build-an-end-to-end-attribute-based-access-control-strategy-with-aws-sso-and-okta/)
+- [Disaster recovery options in the cloud](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html)
+- [Cross-Region disaster recovery using AWS Elastic Disaster Recovery](https://aws.amazon.com/blogs/storage/cross-region-disaster-recovery-using-aws-elastic-disaster-recovery/)
