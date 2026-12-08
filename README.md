@@ -94,3 +94,5 @@
 - [The new AgentCore runtime: Elastic, optimized, and consistently fast starts](https://aws.amazon.com/blogs/machine-learning/the-new-agentcore-runtime-elastic-optimized-and-consistently-fast-starts/)
 - [Guidance for Semantic Caching for GenerativeAI applications using Amazon ElastiCache for Valkey](https://docs.aws.amazon.com/solutions/semantic-caching-for-generative-ai-applications-using-amazon-elasticache-for-valkey/)
 - [What is valkey?](https://aws.amazon.com/elasticache/what-is-valkey/)
+### Dia 5 de 5
+- [New Amazon CloudWatch log class for infrequent access logs at a reduced price](https://aws.amazon.com/blogs/aws/new-amazon-cloudwatch-log-class-for-infrequent-access-logs-at-a-reduced-price/)
