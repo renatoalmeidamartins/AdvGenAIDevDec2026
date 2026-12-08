@@ -96,3 +96,18 @@
 - [What is valkey?](https://aws.amazon.com/elasticache/what-is-valkey/)
 ### Dia 5 de 5
 - [New Amazon CloudWatch log class for infrequent access logs at a reduced price](https://aws.amazon.com/blogs/aws/new-amazon-cloudwatch-log-class-for-infrequent-access-logs-at-a-reduced-price/)
+- Livros interessantes sobre apresentação visual de informações
+    - Cole Nussbaumer Knaflic
+        - [Storytelling with Data: A Data Visualization Guide for Business Professionals](https://www.amazon.com/Storytelling-Data-Visualization-Business-Professionals/dp/1119002257)
+    - Stephen Few
+        - [Show Me the Numbers: Designing Tables and Graphs to Enlighten](https://www.amazon.com/Show-Me-Numbers-Designing-Enlighten/dp/0970601972/)
+        - [Information Dashboard Design: Displaying Data for At-a-Glance Monitoring](https://www.amazon.com/Information-Dashboard-Design-At-Glance/dp/1938377001/)
+    - Edward R. Tufte
+        - [Visual Explanations: Images and Quantities, Evidence and Narrative](https://www.amazon.com/Visual-Explanations-Quantities-Evidence-Narrative/dp/0961392126/)
+        - [The Visual Display of Quantitative Information, 2nd Ed.](https://www.amazon.com/Visual-Display-Quantitative-Information/dp/0961392142/)
+        - [Beautiful Evidence](https://www.amazon.com/Beautiful-Evidence-Edward-R-Tufte/dp/0961392177/)
+        - [The Cognitive Style of PowerPoint: Pitching Out Corrups Within, 2nd ed.](https://www.amazon.com/dp/0961392169)
+- [How to monitor application health using SLOs with Amazon CloudWatch Application Signals](https://aws.amazon.com/blogs/mt/how-to-monitor-application-health-using-slos-with-amazon-cloudwatch-application-signals/)
+- [Generative AI model monitoring](https://docs.aws.amazon.com/sagemaker/latest/dg/genai-model-monitoring.html)
+- [Measuring GitHub Copilot’s Impact on Productivity](https://cacm.acm.org/research/measuring-github-copilots-impact-on-productivity/)
+- [AWS reimagines the getting started experience](https://aws.amazon.com/blogs/aws/aws-reimagines-the-getting-started-experience/)
